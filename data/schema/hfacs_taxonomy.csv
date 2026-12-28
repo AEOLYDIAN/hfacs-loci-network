@@ -1,0 +1,100 @@
+level_1,level_2,level_3,code,description
+Organizational Influence,Resource Management,Human Resources,ORMHR1,Selection
+Organizational Influence,Resource Management,Human Resources,ORMHR2,Staffing/manning
+Organizational Influence,Resource Management,Human Resources,ORMHR3,Training
+Organizational Influence,Resource Management,Monetary/Budget Resources,ORMBR1,Lack of funding
+Organizational Influence,Resource Management,Monetary/Budget Resources,ORMBR2,Excessive cost cutting
+Organizational Influence,Resource Management,Equipment/Facility Resources,ORMER1,Poor design
+Organizational Influence,Resource Management,Equipment/Facility Resources,ORMER2,Purchasing of unsuitable equipment
+Organizational Influence,Organizational Climate,Structure,OOCS1,Chain-of-command
+Organizational Influence,Organizational Climate,Structure,OOCS2,Delegation of authority
+Organizational Influence,Organizational Climate,Structure,OOCS3,Communication
+Organizational Influence,Organizational Climate,Structure,OOCS4,Formal accountability for actions
+Organizational Influence,Organizational Climate,Policies,OOCP1,Hiring and firing
+Organizational Influence,Organizational Climate,Policies,OOCP2,Drugs and alcohol
+Organizational Influence,Organizational Climate,Policies,OOCP3,Promotion
+Organizational Influence,Organizational Climate,Culture,OOCC1,Norms and rules
+Organizational Influence,Organizational Climate,Culture,OOCC2,Organizational justice
+Organizational Influence,Organizational Climate,Culture,OOCC3,Values and beliefs
+Organizational Influence,Organizational Process,Operations,OOPO1,Time pressure
+Organizational Influence,Organizational Process,Operations,OOPO2,Operational tempo
+Organizational Influence,Organizational Process,Operations,OOPO4,Incentives
+Organizational Influence,Organizational Process,Operations,OOPO5,Schedules
+Organizational Influence,Organizational Process,Operations,OOPO6,Deficient planning
+Organizational Influence,Organizational Process,Procedures,OOPP1,Clearly defined objectives
+Organizational Influence,Organizational Process,Procedures,OOPP2,Instructions
+Organizational Influence,Organizational Process,Procedures,OOPP3,Standards
+Organizational Influence,Organizational Process,Oversight,OOPOV1,Risk management
+Organizational Influence,Organizational Process,Oversight,OOPOV2,Safety programs
+Unsafe Supervision,Inadequate Supervision,,USIS1,Failed to provide guidance
+Unsafe Supervision,Inadequate Supervision,,USIS2,Failed to provide operational doctrine
+Unsafe Supervision,Inadequate Supervision,,USIS3,Failed to provide oversight
+Unsafe Supervision,Inadequate Supervision,,USIS4,Failed to provide training
+Unsafe Supervision,Inadequate Supervision,,USIS5,Failed to track qualifications
+Unsafe Supervision,Inadequate Supervision,,USIS6,Failed to track performance
+Unsafe Supervision,Planned Inappropriate Operations,,USPIO1,Failed to provide correct data
+Unsafe Supervision,Planned Inappropriate Operations,,USPIO2,Failed to provide adequate brief time
+Unsafe Supervision,Planned Inappropriate Operations,,USPIO3,Improper manning
+Unsafe Supervision,Planned Inappropriate Operations,,USPIO4,Mission not in accordance with rules/regulations
+Unsafe Supervision,Planned Inappropriate Operations,,USPIO5,Inadequate opportunity for crew rest
+Unsafe Supervision,Failed to Correct a Known Problem,,USFCKP1,Failed to correct document in error
+Unsafe Supervision,Failed to Correct a Known Problem,,USFCKP2,Failed to identify at-risk aviator
+Unsafe Supervision,Failed to Correct a Known Problem,,USFCKP3,Failed to initiate corrective action
+Unsafe Supervision,Failed to Correct a Known Problem,,USFCKP4,Failed to report unsafe tendencies
+Unsafe Supervision,Supervisory Violations,,USSV1,Authorized unnecessary hazard
+Unsafe Supervision,Supervisory Violations,,USSV2,Authorized unqualified crew for flight
+Unsafe Supervision,Supervisory Violations,,USSV3,Failed to enforce rules and regulations
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM1,Channelized attention
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM2,Complacency
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM3,Distraction
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM4,Mental fatigue
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM5,Haste
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM6,Loss of situational awareness
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM7,Misplaced attention
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM8,Task saturation
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Mental States,PUSCAM9,Get-home-itis
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Physiological States,PUSCAP1,Impaired physiological state
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Physiological States,PUSCAP2,Medical illness
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Physiological States,PUSCAP3,Physiological incapacitation
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Adverse Physiological States,PUSCAP4,Physical fatigue
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Physical/Mental Limitation,PUSCL1,Insufficient reaction time
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Physical/Mental Limitation,PUSCL2,Visual limitation
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Physical/Mental Limitation,PUSCL3,Incompatible intelligence/aptitude
+Preconditions for Unsafe Acts,Substandard Conditions of Operators,Physical/Mental Limitation,PUSCL4,Incompatible physical capability
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Crew Resource Management,PUSPCR1,Failed to back-up
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Crew Resource Management,PUSPCR2,Failed to communicate/coordinate
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Crew Resource Management,PUSPCR3,Failed to conduct adequate brief
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Crew Resource Management,PUSPCR4,Failed to use all available resources
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Crew Resource Management,PUSPCR5,Failure of leadership
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Crew Resource Management,PUSPCR6,Misinterpretation of traffic calls
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Personal Readiness,PUSPPR1,Excessive physical training
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Personal Readiness,PUSPPR2,Self-medicating
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Personal Readiness,PUSPPR3,Violation of bottle-to-throttle requirement
+Preconditions for Unsafe Acts,Substandard Practice of Operators,Personal Readiness,PUSPPR4,Violation of crew test requirement
+Unsafe Acts of Pilot Operators,Errors,Skill-Based Errors,UAES1,Breakdown in visual scan
+Unsafe Acts of Pilot Operators,Errors,Skill-Based Errors,UAES2,Failed to prioritize attention
+Unsafe Acts of Pilot Operators,Errors,Skill-Based Errors,UAES3,Inadvertent use of flight controls
+Unsafe Acts of Pilot Operators,Errors,Skill-Based Errors,UAES4,Omitted step in procedure
+Unsafe Acts of Pilot Operators,Errors,Skill-Based Errors,UAES5,Omitted checklist item
+Unsafe Acts of Pilot Operators,Errors,Skill-Based Errors,UAES6,Poor technique
+Unsafe Acts of Pilot Operators,Errors,Skill-Based Errors,UAES7,Over-controlled the aircraft
+Unsafe Acts of Pilot Operators,Errors,Decision Errors,UAED1,Improper procedure
+Unsafe Acts of Pilot Operators,Errors,Decision Errors,UAED2,Misdiagnosed emergency
+Unsafe Acts of Pilot Operators,Errors,Decision Errors,UAED3,Wrong response to emergency
+Unsafe Acts of Pilot Operators,Errors,Decision Errors,UAED4,Exceeded ability
+Unsafe Acts of Pilot Operators,Errors,Decision Errors,UAED5,Inappropriate maneuver
+Unsafe Acts of Pilot Operators,Errors,Decision Errors,UAED6,Poor decision
+Unsafe Acts of Pilot Operators,Errors,Perceptual Errors,UAEP1,Misjudged distance/altitude/airspeed
+Unsafe Acts of Pilot Operators,Errors,Perceptual Errors,UAEP2,Spatial disorientation
+Unsafe Acts of Pilot Operators,Errors,Perceptual Errors,UAEP3,Visual illusion
+Unsafe Acts of Pilot Operators,Violations,,UAV1,Failed to adhere to brief
+Unsafe Acts of Pilot Operators,Violations,,UAV2,Failed to use the radar altimeter
+Unsafe Acts of Pilot Operators,Violations,,UAV3,Failed to properly prepare for the flight
+Unsafe Acts of Pilot Operators,Violations,,UAV4,Flew an unauthorized approach
+Unsafe Acts of Pilot Operators,Violations,,UAV5,Flew an overaggressive maneuver
+Unsafe Acts of Pilot Operators,Violations,,UAV6,Violated training rules
+Unsafe Acts of Pilot Operators,Violations,,UAV7,Briefed unauthorized flight
+Unsafe Acts of Pilot Operators,Violations,,UAV8,Not current/qualified for the mission
+Unsafe Acts of Pilot Operators,Violations,,UAV9,Intentionally exceeded the limits of the aircraft
+Unsafe Acts of Pilot Operators,Violations,,UAV10,Continued low-altitude flight in VMC
+Unsafe Acts of Pilot Operators,Violations,,UAV11,Unauthorized low-altitude canyon running
