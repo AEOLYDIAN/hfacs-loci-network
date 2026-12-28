@@ -1,0 +1,43 @@
+[
+  {
+    "Flight Details": {
+      "Flight Number": "IRC3704",
+      "Operator": "Iran Aseman Airlines",
+      "Date": "2018-02-18",
+      "Continent": "Asia",
+      "Link": "https://asn.flightsafety.org/reports/2018/20180218_AT72_EP-ATS.pdf"
+    },
+    "Code Vector": [
+      "ORMHR3",
+      "ORMER1",
+      "OOCS3",
+      "OOPP2",
+      "OOPP3",
+      "USIS3",
+      "USIS4",
+      "USPIO1",
+      "USPIO2",
+      "USPIO3",
+      "USFCKP3",
+      "PUSCAM2",
+      "PUSCAM6",
+      "PUSCAM8",
+      "PUSPCR2",
+      "PUSPCR4",
+      "PUSPCR5",
+      "UAES4",
+      "UAES5",
+      "UAES6",
+      "UAED6",
+      "UAV4"
+    ],
+    "Edges": [
+      ["ORMHR3", "USIS4"],
+      ["OOCS3", "USPIO1"],
+      ["USIS3", "PUSPCR2"],
+      ["PUSPCR4", "UAES5"],
+      ["USPIO1", "PUSCAM6"],
+      ["PUSPCR2", "UAES4"]
+    ]
+  }
+]
